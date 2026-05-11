@@ -1,0 +1,22 @@
+MobaXterm:
+
+1.
+sudo dnf install -y httpd
+sudo systemctl start httpd
+cd /var/www/html
+2.
+sudo chown -R ec2-user:ec2-user /var/www/html
+sudo chmod -R 755 /var/www/html
+
+
+PuTTY:
+
+1. sudo yum install -y screenfetch && screenfetch
+2. sudo yum install -y httpd
+    sudo systemctl start httpd
+3. # Open a new file
+sudo nano /var/www/html/index.html
+
+4. Type your HTML code (e.g., <h1>Browser-only AWS Demo</h1>).
+
+5. Save & Exit: Press Ctrl + O, then Enter to save, and Ctrl + X to exit.
