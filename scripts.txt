@@ -3,6 +3,7 @@ MobaXterm:
 1.
 sudo dnf install -y httpd
 sudo systemctl start httpd
+sudo systemctl enable httpd
 cd /var/www/html
 2.
 sudo chown -R ec2-user:ec2-user /var/www/html
@@ -14,6 +15,7 @@ PuTTY:
 1. sudo yum install -y screenfetch && screenfetch
 2. sudo yum install -y httpd
     sudo systemctl start httpd
+    sudo systemctl enable httpd
 3. # Open a new file
 sudo nano /var/www/html/index.html
 
